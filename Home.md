@@ -8,5 +8,6 @@ This repository is for Web Development (CS5610) at Northeastern University for S
 
 ### Links
 
-Link to Web Application: https://vishwanath-vinod-webdev.herokuapp.com/Link to Project (coming soon)
-Link to Assignment (coming soon)
+1. Link to Web Application: https://vishwanath-vinod-webdev.herokuapp.com/
+2. Link to Project (coming soon)
+2. Link to Assignment (coming soon)
