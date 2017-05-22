@@ -20,6 +20,18 @@ My project is to build a web application to serve as a course website to be used
 1. Students: Receive grades, track course, communicate and help other students
 1. Teaching Assistants: Grade students, answer student questions, collaborate with teachers & other TA's
 
+### User relationships to other users
+
+1. Teachers:
+   - Teachers can assign and un-assign TA's to a course
+   - Teachers can add and remove students from a course
+1. Students:
+   - communicate with teachers
+   - communicate with students
+1. Teaching Assistants:
+   - communicate with teachers
+   - communicate with students
+
 ### User relationships to Domain Objects
 1. Teachers: 
    - teachers are assigned to multiple courses
